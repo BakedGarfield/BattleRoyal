@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "wevelgembattle",
+  "version": "${version}",
+  "name": "Wevelgem Battle Royale",
+  "description": "Server-side bring-your-own-kit Battle Royale with persistent inventory snapshots.",
+  "environment": "server",
+  "entrypoints": {"main": ["be.wevelgem.battleroyale.BattleRoyale"]},
+  "mixins": ["wevelgembattle.mixins.json"],
+  "depends": {"fabricloader": ">=0.20.1", "minecraft": "~26.3", "java": ">=25", "fabric-api": "*"}
+}

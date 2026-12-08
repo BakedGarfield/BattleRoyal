@@ -1,0 +1,22 @@
+{
+  "arenaDimension": "wevelgembattle:arena",
+  "centerX": 0.0, "centerZ": 0.0,
+  "radius": 48, "finalRadius": 12,
+  "shrinkAfterSeconds": 90, "shrinkSeconds": 180,
+  "spawnHeight": 115, "minPlayers": 2, "maxPlayers": 16,
+  "countdownSeconds": 90, "maxDropSeconds": 45,
+  "joinDimension": "minecraft:overworld",
+  "joinX": null, "joinY": null, "joinZ": null,
+  "forbidden": ["minecraft:ender_chest", "minecraft:elytra", "minecraft:breeze_rod"],
+  "limits": {
+    "golden_apples": 2,
+    "diamond_apples": 64,
+    "shulker_boxes": 2,
+    "minecraft:wind_charge": 64,
+    "minecraft:experience_bottle": 64,
+    "minecraft:totem_of_undying": 1,
+    "minecraft:cobweb": 64
+  },
+  "diamondAppleIds": ["*:diamond_apple"],
+  "arenaBlockedUse": ["minecraft:flint_and_steel", "minecraft:fire_charge", "minecraft:water_bucket", "minecraft:lava_bucket", "minecraft:powder_snow_bucket", "minecraft:bucket", "minecraft:end_crystal", "minecraft:tnt", "minecraft:respawn_anchor", "minecraft:chorus_fruit", "minecraft:ender_eye"]
+}

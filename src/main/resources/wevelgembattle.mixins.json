@@ -1,0 +1,1 @@
+{"required":true,"minVersion":"0.8","package":"be.wevelgem.battleroyale.mixin","compatibilityLevel":"JAVA_25","mixins":["CommandGuardMixin","DeathMixin"],"injectors":{"defaultRequire":1}}
